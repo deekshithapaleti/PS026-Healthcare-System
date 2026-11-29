@@ -53,3 +53,8 @@ Provides service registration and discovery for the microservices.
 # 🚀 Project Goal
 
 The goal of this project is to demonstrate a scalable healthcare management platform using a microservices architecture, with independent services for patients, appointments, billing, authentication, service discovery, and API routing.
+
+🔗 LinkedIn Article
+Explore the article on Enterprise Healthcare Operations and Patient Consultation:
+
+📖 Enterprise Healthcare Operations – Patient Consultation
