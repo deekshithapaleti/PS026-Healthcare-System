@@ -54,7 +54,8 @@ Provides service registration and discovery for the microservices.
 
 The goal of this project is to demonstrate a scalable healthcare management platform using a microservices architecture, with independent services for patients, appointments, billing, authentication, service discovery, and API routing.
 
-🔗 LinkedIn Article
-Explore the article on Enterprise Healthcare Operations and Patient Consultation:
+# 🔗 LinkedIn Article
 
-📖 Enterprise Healthcare Operations – Patient Consultation
+Explore the article on Enterprise Healthcare Operations and Patient Consultation.
+
+📖 **[Enterprise Healthcare Operations – Patient Consultation](https://www.linkedin.com/pulse/enterprise-healthcare-operations-patient-consultation-tallapalli-assaf)**
